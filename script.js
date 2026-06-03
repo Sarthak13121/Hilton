@@ -11,113 +11,169 @@ const CATALOG = [
         id: '1',
         name: 'Solid Seal Ball Valve (Short Handle)',
         size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
-        variant: 'Black, White & Grey varieties available',
+        variant: 'Black',
         tab: 'valves',
         img: 'Picture1.png'
     },
     {
-        id: '10',
-        name: 'Long Handle Solid Seal Ball Valve',
+        id: '2',
+        name: 'Solid Seal Ball Valve (Short Handle)',
         size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
-        variant: 'Black, White & Grey — Premium Heavy Cast',
+        variant: 'white',
+        tab: 'valves',
+        img: 'Picture2.png'
+    },
+    {
+        id: '3',
+        name: 'Solid seal ball Valve(Long Handle)',
+        size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
+        variant: 'Black',
+        tab: 'valves',
+        img: 'Picture3.png'
+    },
+    {
+        id: '4',
+        name: 'Solid seal ball Valve(Long Handle)',
+        size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
+        variant: 'white',
+        tab: 'valves',
+        img: 'Picture4.png'
+    },
+    {
+        id: '5',
+        name: 'MS handle solid ball valve',
+        size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
+        variant: 'Black',
+        tab: 'valves',
+        img: 'Picture5.png'
+    },
+    {
+        id: '6',
+        name: 'MS handle solid ball valve',
+        size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
+        variant: 'White',
+        tab: 'valves',
+        img: 'Picture6.png'
+    },
+    {
+        id: '7',
+        name: 'CPVC Ball Valve (Short Handle)',
+        size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
+        variant: 'white',
+        tab: 'valves',
+        img: 'Picture8.png'
+    },
+    {
+        id: '8',
+        name: 'CPVC Ball Valve (Long Handle)',
+        size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
+        variant: 'white',
+        tab: 'valves',
+        img: 'Picture7.png'
+    },
+    {
+        id: '9',
+        name: 'R-UPVC Rigid Ball Valve(Short Handle)',
+        size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
+        variant: 'Grey — Standard Industrial Matte Finish',
         tab: 'valves',
         img: 'Picture10.png'
     },
     {
-        id: '19',
-        name: 'M.S. Handle Solid Ball Valve',
-        size: '2" (63 mm) to 8" (200 mm) — includes 2", 2½", 3", 4", 5", 6", 7", 8"',
-        variant: 'Black, White — Standard Industrial High-Grade Castings',
-        tab: 'valves',
-        img: 'Picture19.jpg'
-    },
-    {
-        id: '27',
-        name: 'CPVC Ball Valve (High Temperature)',
-        size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
-        variant: 'Cream / Orange — Hot-Water Mold Execution',
-        tab: 'valves',
-        img: 'Picture27.png'
-    },
-    {
-        id: '36',
-        name: 'R-UPVC Rigid Ball Valve',
+        id: '10',
+        name: 'R-UPVC Rigid Ball Valve(Long Handle)',
         size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
         variant: 'Grey — Standard Industrial Matte Finish',
         tab: 'valves',
-        img: 'Picture36.png'
+        img: 'Picture9.png'
     },
     {
-        id: '45',
-        name: 'PP. UPVC Hybrid Ball Valve',
+        id: '11',
+        name: 'PP. UPVC Hybrid Ball Valve(Short Handle)',
         size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
         variant: 'White / Grey — Composite Formulation',
         tab: 'valves',
-        img: 'Picture45.png'
+        img: 'Picture12.png'
     },
     {
-        id: '54',
-        name: 'Screwed End Flange Valve',
+        id: '12',
+        name: 'PP. UPVC Hybrid Ball Valve(Long Handle)',
+        size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
+        variant: 'White / Grey — Composite Formulation',
+        tab: 'valves',
+        img: 'Picture11.png'
+    },
+    {
+        id: '13',
+        name: 'Screwed Ended Flange Valve',
         size: '15 mm to 250 mm (ranges: 15–65 mm & 80–250 mm)',
         variant: 'Black — Solid Heavy Matte Compound',
         tab: 'valves',
-        img: 'Picture20.png'
+        img: 'Picture14.png'
     },
     {
-        id: '56',
+        id: '14',
         name: 'Male Female Compact Utility Valve',
-        size: '1" (25 mm)',
-        variant: 'Black Body / Blue Accent Lever',
-        tab: 'valves',
-        img: 'Picture15.png'
-    },
-    {
-        id: '57',
-        name: 'MTA Rain Pipe Pressure Valve',
         size: '1" (25 mm)',
         variant: 'Black Body / Blue Accent Lever',
         tab: 'valves',
         img: 'Picture16.png'
     },
     {
-        id: '58',
-        name: 'Three-Way Multi Routing Flow Valve',
+        id: '15',
+        name: 'MTA Rain Pipe Pressure Valve',
+        size: '1" (25 mm)',
+        variant: 'Black Body / Blue Accent Lever',
+        tab: 'valves',
+        img: 'Picture17.png'
+    },
+    {
+        id: '16',
+        name: 'Three-Way ball Valve (Short Handle)',
         size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
         variant: 'Grey / White — Selector Shell Housing',
         tab: 'valves',
-        img: 'Picture58.png'
+        img: 'Picture18.png'
     },
     {
-        id: '67',
+        id: '17',
+        name: 'Three-Way ball Valve (Long Handle)',
+        size: '1/2" (20 mm) to 4" (110 mm) — includes 1/2", 3/4", 1", 1¼", 1½", 2", 2½", 3", 4"',
+        variant: 'Grey / White — Selector Shell Housing',
+        tab: 'valves',
+        img: 'Picture19.jpg'
+    },
+    {
+        id: '18',
         name: 'Single Piece Ball Valve (Plain Socket)',
         size: '50 mm to 110 mm',
         variant: 'Grey — Solid Industrial Dark Grey Casting',
         tab: 'valves',
-        img: 'Picture8.png'
+        img: 'Picture21.png'
     },
     {
-        id: '68',
+        id: '19',
         name: 'Single Piece Ball Valve (Threaded End)',
         size: '50 mm to 110 mm',
         variant: 'Grey — Solid Industrial Dark Grey Casting',
         tab: 'valves',
-        img: 'Picture8.png'
+        img: 'Picture21.png'
     },
     {
-        id: '69',
+        id: '20',
         name: 'Prince Utility Ball Valve (Plain Slip)',
         size: '15 mm to 100 mm (all sizes)',
-        variant: 'Blue / Black — High-Vis Toggle Combo',
+        variant: '',
         tab: 'valves',
-        img: 'Picture1.png'
+        img: 'Picture22.png'
     },
     {
-        id: '70',
+        id: '21',
         name: 'Prince Utility Ball Valve (Threaded)',
         size: '15 mm to 100 mm (all sizes)',
-        variant: 'Blue / Black — High-Vis Toggle Combo',
+        variant: '',
         tab: 'valves',
-        img: 'Picture2.png'
+        img: 'Picture22.png'
     },
     {
         id: '373',
@@ -125,7 +181,7 @@ const CATALOG = [
         size: '1/2" to 4" (20 mm to 110 mm)',
         variant: 'Grey — Standard Industrial Finish',
         tab: 'valves',
-        img: 'Picture373.png'
+        img: 'Picture241.png'
     },
     {
         id: '382',
@@ -133,7 +189,7 @@ const CATALOG = [
         size: '1/2" to 4" (20 mm to 110 mm)',
         variant: 'Grey — Standard Industrial Finish',
         tab: 'valves',
-        img: 'Picture382.png'
+        img: 'Picture242.png'
     },
     {
         id: '391',
@@ -141,494 +197,534 @@ const CATALOG = [
         size: '1/2" to 4" (20 mm to 110 mm)',
         variant: 'White — Architectural Smooth Pure White Mold',
         tab: 'valves',
-        img: 'Picture24.png'
+        img: 'Picture243.png'
     },
     {
-        id: '368',
+        id: '22',
         name: 'Plastic MDPE Compression Line Ball Valve',
         size: '20 mm',
         variant: 'Black Core Body + Bright Blue Nut',
         tab: 'valves',
-        img: 'Picture206.png'
+        img: 'Picture236.png'
     },
 
     // ════════════════════════════════
     // CATEGORY 2: NRV / FOOT VALVES & SADDLES
     // ════════════════════════════════
     {
-        id: '71',
+        id: '23',
         name: 'N.R.V. Check Valve (Nut-Bolt Ball Type)',
         size: '50 mm to 160 mm (all sizes)',
         variant: 'Black — Heavy Shielded Matte Compound',
         tab: 'saddles',
-        img: 'Picture21.png'
+        img: 'Picture23.png'
     },
     {
-        id: '72',
+        id: '24',
         name: 'Solid NRV (Plain Ball Type)',
         size: '50 mm to 160 mm (all sizes)',
         variant: 'Black — Heavy Shielded Matte Compound',
         tab: 'saddles',
-        img: 'Picture2.png'
+        img: 'Picture24.png'
     },
     {
-        id: '73',
+        id: '25',
         name: 'Solid NRV (Threaded Ball Type)',
         size: '50 mm to 160 mm (all sizes)',
         variant: 'Black — Heavy Shielded Matte Compound',
         tab: 'saddles',
-        img: 'Picture2.png'
+        img: 'Picture25.png'
     },
     {
-        id: '74',
-        name: 'Solid NRV (Flanged Block Type)',
+        id: '26',
+        name: 'Solid NRV (Flange Ball Type)',
         size: '50 mm to 160 mm (all sizes)',
         variant: 'Black — Heavy Shielded Matte Compound',
         tab: 'saddles',
-        img: 'Picture21.png'
+        img: 'Picture26.png'
     },
     {
-        id: '76',
-        name: 'Service Main Branch Saddle (Black)',
+        id: '27',
+        name: 'Service Saddle (Black)',
         size: '1½" to 10" (ranges: 1½"–4" & 5"–10")',
         variant: 'Black — High-Impact Industrial Resin',
         tab: 'saddles',
-        img: 'Picture25.png'
+        img: 'Picture27.png'
     },
     {
-        id: '78',
-        name: 'Pipe Support Anchoring Saddle (Grey)',
+        id: '28',
+        name: 'Pipe Saddle (Grey)',
         size: '1½" to 10" (ranges: 1½"–4" & 5"–10")',
         variant: 'Grey — Engineered High-Density Casting',
         tab: 'saddles',
-        img: 'Picture25.png'
+        img: 'Picture28.png'
     },
     {
-        id: '80',
-        name: 'D-Joint Leak Containment Sleeve — Short (Black)',
+        id: '29',
+        name: 'D-Joint — Short (Black)',
         size: '2" to 10" (ranges: 2"–5" & 6"–10")',
         variant: 'Black — High-Pressure Carbon Leak Sleeve',
         tab: 'saddles',
-        img: 'Picture26.png'
+        img: 'Picture29.png'
     },
     {
-        id: '82',
-        name: 'D-Joint Leak Containment Sleeve — Long (Black)',
+        id: '30',
+        name: 'D-Joint — Long (Black)',
         size: '2" to 10" (ranges: 2"–5" & 6"–10")',
         variant: 'Black — High-Pressure Carbon Leak Sleeve',
         tab: 'saddles',
-        img: 'Picture26.png'
+        img: 'Picture30.png'
     },
     {
-        id: '88',
-        name: 'Industrial Pipe Flange (Open)',
+        id: '31',
+        name: 'D-Joint — O-Ring',
+        size: '2" to 10" (ranges: 2"–5" & 6"–10")',
+        variant: 'Black — High-Pressure Carbon Leak Sleeve',
+        tab: 'saddles',
+        img: 'Picture31.png'
+    },
+    {
+        id: '32',
+        name: 'Flange (Open)',
         size: '2" to 6"',
         variant: 'Black — Solid Machined Carbon Poly',
         tab: 'saddles',
-        img: 'Picture28.png'
     },
     {
-        id: '89',
-        name: 'Industrial Pipe Flange (Close Blind)',
+        id: '33',
+        name: 'Flange (Close Blind)',
         size: '2" to 10"',
         variant: 'Black — Solid Machined Carbon Poly',
         tab: 'saddles',
-        img: 'Picture28.png'
     },
     {
-        id: '90',
-        name: 'Industrial Pipe Flange (Taper TEL Profile)',
+        id: '34',
+        name: 'Flange (TEL)',
         size: '2" to 10"',
         variant: 'Black — Solid Machined Carbon Poly',
         tab: 'saddles',
-        img: 'Picture28.png'
+        img: 'Picture32.png'
     },
     {
-        id: '91',
-        name: 'Industrial Flange with Collar Ring',
+        id: '35',
+        name: 'Flange with Collar',
         size: '4"',
         variant: 'Black — Solid Machined Carbon Poly',
         tab: 'saddles',
-        img: 'Picture28.png'
+        img: 'Picture33.png'
     },
     {
-        id: '93',
-        name: 'Heavy Structural Deep Well Bore Cap',
+        id: '36',
+        name: 'Bore Cap(Black)',
         size: '4" to 10"',
         variant: 'Black — High-Impact Matte Resin',
+        tab: 'saddles',
+        img: 'Picture35.png'
+    },
+    {
+        id: '37',
+        name: 'MTV',
+        size: '4" to 10"',
+        variant: '',
         tab: 'saddles',
         img: 'Picture34.png'
     },
     {
-        id: '119',
+        id: '38',
+        name: 'Back flow NRV',
+        size: '4" to 10"',
+        variant: '',
+        tab: 'saddles',
+        img: 'Picture36.png'
+    },
+    {
+        id: '39',
         name: 'Service Saddle (White)',
         size: '1¼" to 6" (all sizes)',
         variant: 'White — Pristine Sanitary Grade',
         tab: 'saddles',
-        img: 'Picture118.png'
+        img: 'Picture61.png'
     },
     {
-        id: '120',
-        name: 'Pipe Support Anchoring Saddle (White)',
+        id: '40',
+        name: 'Pipe Saddle (White)',
         size: '2" to 6"',
         variant: 'White — Pristine Sanitary Grade',
         tab: 'saddles',
-        img: 'Picture118.png'
+        img: 'Picture62.png'
     },
     {
-        id: '121',
-        name: 'D-Joint Repair Sleeve — Short (White)',
+        id: '41',
+        name: 'D-Joint  Short (White)',
         size: '2" to 10" (all sizes)',
         variant: 'White — Pristine Sanitary Grade',
         tab: 'saddles',
-        img: 'Picture118.png'
+        img: 'Picture63.png'
     },
     {
-        id: '122',
-        name: 'D-Joint Repair Sleeve — Long (White)',
+        id: '42',
+        name: 'D-Joint — Long (White)',
         size: '2½" to 10" (all sizes)',
         variant: 'White — Pristine Sanitary Grade',
         tab: 'saddles',
-        img: 'Picture118.png'
+        img: 'Picture64.png'
     },
 
     // ════════════════════════════════
     // CATEGORY 3: PIPELINE FITTINGS
     // ════════════════════════════════
+    
     {
-        id: '92',
-        name: 'M.T.A. Pipeline Male Threaded Adapter',
-        size: '2" to 4"',
-        variant: 'Black — High-Impact Matte Resin',
+        id: '43',
+        name: 'Elbow',
+        size: '1¼" to 4" (all sizes)',
+        variant: 'Grey (Standard)',
         tab: 'fittings',
-        img: 'Picture34.png'
+        img: 'Picture37.png'
     },
     {
-        id: '95',
-        name: '90-Degree Pipeline Elbow',
+        id: '44',
+        name: 'Elbow',
+        size: '1¼" to 4" (all sizes)',
+        variant: 'White (Virgin variant)',
+        tab: 'fittings',
+        img: 'Picture38.png'
+    },
+    {
+        id: '45',
+        name: 'Tee(Gray)',
+        size: '1¼" to 4" (all sizes)',
+        variant: 'Grey (Standard)',
+        tab: 'fittings',
+        img: 'Picture39.jpg'
+    },
+    {
+        id: '46',
+        name: 'Tee(Vergin)',
+        size: '1¼" to 4" (all sizes)',
+        variant: 'White (Virgin variant)',
+        tab: 'fittings',
+        img: 'Picture40.png'
+    },
+    {
+        id: '47',
+        name: 'Coupler Sleeve',
         size: '1¼" to 4" (all sizes)',
         variant: 'Grey (Standard) / White (Virgin variant)',
         tab: 'fittings',
-        img: 'Picture34.png'
+        img: 'Picture42.jpg'
     },
+    
     {
-        id: '97',
-        name: 'Equal Tee Fluid Distribution Branch',
-        size: '1¼" to 4" (all sizes)',
-        variant: 'Grey (Standard) / White (Virgin variant)',
-        tab: 'fittings',
-        img: 'Picture34.png'
-    },
-    {
-        id: '99',
-        name: 'Inline Straight Joint Coupler Sleeve',
-        size: '1¼" to 4" (all sizes)',
-        variant: 'Grey (Standard) / White (Virgin variant)',
-        tab: 'fittings',
-        img: 'Picture34.png'
-    },
-    {
-        id: '101',
-        name: 'Pipeline Roof Vent Air Breather Cowl',
+        id: '48',
+        name: 'Vent Cowl',
         size: '1¼" to 4" (all sizes)',
         variant: 'Grey — Standard Distribution',
         tab: 'fittings',
-        img: 'Picture34.png'
+        img: 'Picture41.jpg'
     },
     {
-        id: '102',
-        name: 'Plain Thread Interlocking Pipe Union',
+        id: '49',
+        name: 'Union(Black)',
         size: '2" to 3"',
         variant: 'Black — Heavy Injection Solid Mold',
         tab: 'fittings',
-        img: 'Picture15.png'
+        img: 'Picture44.png'
     },
     {
-        id: '103',
-        name: 'Sanitary Bathroom Nani Trap (White)',
+        id: '50',
+        name: 'Nani Trap (White)',
         size: '1¼" to 4" (all sizes)',
         variant: 'White — Pristine Sanitary Grade',
         tab: 'fittings',
-        img: 'Picture118.png'
+        img: 'Picture45.jpg'
     },
     {
-        id: '105',
-        name: 'Threaded End Cap Pipe Termination',
+        id: '51',
+        name: 'End Cap(thd)',
         size: '1¼" to 4" (all sizes)',
         variant: 'Grey — Standard Distribution',
         tab: 'fittings',
-        img: 'Picture34.png'
+        img: 'Picture46.jpg'
     },
     {
-        id: '106',
-        name: 'Plain End Cap Pipe Termination',
+        id: '52',
+        name: 'Plain End Cap',
         size: '1¼" to 4" (all sizes)',
         variant: 'Grey — Standard Distribution',
         tab: 'fittings',
-        img: 'Picture34.png'
+        img: 'Picture46.jpg'
     },
     {
-        id: '159',
-        name: 'Hose Collar Adapter (Outer Thread)',
+        id: '53',
+        name: 'Hose Collar(out thread)',
         size: '15 mm to 50 mm (all sizes)',
         variant: 'Black — Solid Carbon Heavy Matte',
         tab: 'fittings',
-        img: 'Picture69.png'
+        img: 'Picture76.png'
     },
     {
-        id: '161',
-        name: 'Hose Collar Adapter (Inner Thread)',
+        id: '54',
+        name: 'Hose Collar(Inner Thread)',
         size: '15 mm to 50 mm (all sizes)',
         variant: 'Black — Solid Carbon Heavy Matte',
         tab: 'fittings',
-        img: 'Picture69.png'
+        img: 'Picture77.png'
     },
     {
-        id: '163',
-        name: 'Hose Connector Terminal Socket (Blue)',
+        id: '55',
+        name: 'Hose Connector (Blue)',
         size: '15 mm to 50 mm (all sizes)',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'fittings',
-        img: 'Picture69.png'
+        img: 'Picture78.png'
     },
     {
-        id: '165',
-        name: 'Hose Connector Terminal Socket (Black)',
+        id: '56',
+        name: 'Hose Connector (Black)',
         size: '32 mm to 50 mm (all sizes)',
         variant: 'Black — High-Impact Resistant',
         tab: 'fittings',
-        img: 'Picture69.png'
+        img: 'Picture79.png'
     },
     {
-        id: '174',
-        name: 'Blue Threaded 90-Degree Bend',
+        id: '57',
+        name: 'Blue Threaded Bend',
         size: '15 mm to 100 mm (all sizes)',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'fittings',
-        img: 'Picture88.png'
+        img: 'Picture84.png'
     },
     {
-        id: '175',
-        name: 'Blue Threaded Pipeline Flange',
+        id: '58',
+        name: 'Blue Threaded Flange',
         size: '40 mm to 100 mm (all sizes)',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'fittings',
-        img: 'Picture88.png'
+        img: 'Picture85.png'
     },
     {
-        id: '176',
-        name: 'Bulkhead Tank Nipple Fitting (Blue)',
+        id: '59',
+        name: 'Tank Nipple Fitting (Blue)',
         size: '15 mm to 80 mm',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'fittings',
-        img: 'Picture88.png'
+        img: 'Picture86.png'
     },
     {
-        id: '177',
-        name: 'Bulkhead Tank Nipple Fitting (White)',
+        id: '60',
+        name: 'Tank Nipple Fitting (White)',
         size: '15 mm to 50 mm',
         variant: 'White — Pure Alabaster Sanitary',
         tab: 'fittings',
-        img: 'Picture88.png'
+        img: 'Picture87.png'
     },
     {
-        id: '188',
-        name: 'Fluid Transport Pipe Nipple (Blue)',
+        id: '61',
+        name: 'Pipe Nipple (Blue)',
         size: '3" (15–25 mm) · 4" (15–40 mm) · 6" (15–65 mm) · 9" (15–65 mm) · 12" (15–65 mm)',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'fittings',
-        img: 'Picture88.png'
+        img: 'Picture94.png'
     },
     {
-        id: '194',
-        name: 'P.P. Network Pipeline Connection Elbow',
+        id: '62',
+        name: 'P.P. Elbow',
         size: '15 mm to 80 mm (all sizes)',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'fittings',
-        img: 'Picture194.png'
+        img: 'Picture96.png'
     },
     {
-        id: '195',
-        name: 'P.P. Network Pipeline Connection Tee',
+        id: '63',
+        name: 'P.P. Tee',
         size: '15 mm to 80 mm (all sizes)',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'fittings',
-        img: 'Picture194.png'
+        img: 'Picture97.png'
     },
     {
-        id: '196',
-        name: 'P.P. Network Pipeline Coupling',
+        id: '64',
+        name: 'P.P. Cupline',
         size: '15 mm to 80 mm (all sizes)',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'fittings',
-        img: 'Picture194.png'
+        img: 'Picture98.png'
     },
     {
-        id: '197',
-        name: 'P.P. Network Pipeline Union',
+        id: '65',
+        name: 'P.P. Union',
         size: '15 mm to 80 mm (all sizes)',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'fittings',
-        img: 'Picture194.png'
+        img: 'Picture99.png'
     },
     {
-        id: '198',
-        name: 'P.P. Network Pipeline Hex Nipple',
+        id: '66',
+        name: 'P.P. Hex Nipple',
         size: '15 mm to 80 mm (all sizes)',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'fittings',
-        img: 'Picture194.png'
+        img: 'Picture100.png'
     },
     {
-        id: '199',
-        name: 'P.P. Internal Network Plug / Bush (Blue)',
+        id: '67',
+        name: 'P.P. Plug / Bush (Blue)',
         size: '15 mm to 80 mm (all sizes)',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'fittings',
-        img: 'Picture194.png'
+        img: 'Picture101.png'
     },
     {
-        id: '200',
-        name: 'P.P. Internal Network Plug / Bush (Black)',
+        id: '68',
+        name: 'P.P. Plug / Bush (Black)',
         size: '15 mm to 25 mm',
         variant: 'Black — High-Impact Resistant Matte',
         tab: 'fittings',
-        img: 'Picture194.png'
+        img: 'Picture102.png'
     },
     {
-        id: '201',
-        name: 'P.P. Retaining Network Pipe Cap Terminal',
+        id: '69',
+        name: 'P.P. Cap/plug',
         size: '15 mm to 80 mm (all sizes)',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'fittings',
-        img: 'Picture194.png'
+        img: 'Picture103.png'
     },
     {
-        id: '349',
-        name: 'F.T.A. Connector Adapter (Molded Brass Thread)',
+        id: '70',
+        name: 'F.T.A. Adapter (Molded Brass Thread)',
         size: '20 mm',
         variant: 'Black Body + Machine Knurled Brass',
         tab: 'fittings',
-        img: 'Picture206.png'
+        img: 'Picture223.png'
     },
     {
-        id: '350',
-        name: 'F.T.A. Connector Adapter (Plain Running Thread)',
+        id: '71',
+        name: 'F.T.A.  Adapter (Plain Running Thread)',
         size: '20 mm',
         variant: 'Black — Dense UV-Stabilized Matte Poly',
         tab: 'fittings',
-        img: 'Picture206.png'
+        img: 'Picture224.png'
     },
     {
-        id: '361',
-        name: 'MDPE Pipe Compression End Cap',
+        id: '72',
+        name: 'Compression End Cap',
         size: '20 mm',
         variant: 'Black Core Body + Bright Blue Nut',
         tab: 'fittings',
-        img: 'Picture206.png'
+        img: 'Picture231.png'
     },
     {
-        id: '363',
-        name: 'MDPE Pipe Compression Straight Union Coupler',
+        id: '73',
+        name: 'MDPE  Compression both side Coupler',
         size: '20 mm',
         variant: 'Black Core Body + Bright Blue Nut',
         tab: 'fittings',
-        img: 'Picture206.png'
+        img: 'Picture234.png'
     },
 
     // ════════════════════════════════
     // CATEGORY 4: BATHROOM FITTINGS
     // ════════════════════════════════
     {
-        id: '180',
-        name: 'Polypropylene (PP) Core Ball Cock',
+        id: '74',
+        name: 'Polypropylene (PP) Ball Cock',
         size: '15 mm to 25 mm',
-        variant: 'White / Blue — Clean Sanitary',
+        variant: 'White ',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture90.png'
     },
     {
-        id: '184',
-        name: 'High-Gloss ABS Core Ball Cock',
+        id: '75',
+        name: 'ABS Core Ball Cock',
         size: '15 mm to 25 mm',
         variant: 'White / Chrome Finish',
         tab: 'bathroom',
-        img: 'Picture119.jpg'
+        img: 'Picture92.png'
     },
     {
-        id: '193',
-        name: 'PTMT Flexible Braided Connection Hose',
+        id: '76',
+        name: 'PTMT Connection pipe',
         size: '12" to 2 MTR lengths',
         variant: 'White Base + Stainless Nuts',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture95.png'
     },
     {
-        id: '204',
+        id: '77',
         name: 'T-Cock Tap',
         size: '15 mm to 25 mm',
         variant: 'White / Colored Knobs — Standard & Fancy variants available',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture103.png'
     },
     {
-        id: '206',
-        name: 'Pan Cock Faucet Spout',
+        id: '78',
+        name: 'Pan Cock (Heavy)',
         size: '15 mm to 25 mm',
-        variant: 'White / Colored Knobs — Heavy & Deluxe variants available',
+        variant: 'Blue / Colored Knobs — Heavy & Deluxe variants available',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture105.png'
     },
     {
-        id: '208',
-        name: 'Handi Cock Small Valve Tap',
+        id: '79',
+        name: 'Handi Cock Tap',
         size: '15 mm to 20 mm',
-        variant: 'White / Colored — Ergonomic Design',
+        variant: 'Blue / Colored — Ergonomic Design',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture109.png'
     },
     {
-        id: '210',
-        name: 'Spring Loaded Sanitary Push Cock',
+        id: '80',
+        name: 'Push Cock',
         size: '15 mm',
         variant: 'White — Pristine Smooth Pure',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture106.png'
     },
     {
-        id: '211',
-        name: 'Washing Machine Supply Mosco Adapter',
+        id: '81',
+        name: 'Machine Adapter',
         size: '15 mm to 25 mm',
-        variant: 'White — Pristine Smooth Pure',
+        variant: 'Pristine Smooth Pure',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture107.png'
     },
     {
-        id: '212',
-        name: 'Concealed Bush Line Wall Valve Cover',
+        id: '82',
+        name: 'Concealed Bush(Light) ',
         size: '15 mm to 20 mm',
         variant: 'White — Pristine Smooth Pure',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture110.png'
     },
     {
-        id: '217',
-        name: 'Aaro Cock (Short / Long Thread)',
+        id: '83',
+        name: 'Aaro Cock (Short)',
         size: '15 mm',
         variant: 'White — Pristine Smooth Pure',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture114.png'
     },
     {
-        id: '219',
+        id: '84',
+        name: 'Aaro Cock (Long Thread)',
+        size: '15 mm',
+        variant: 'White — Pristine Smooth Pure',
+        tab: 'bathroom',
+        img: 'Picture115.png'
+    },
+    {
+        id: '85',
         name: 'Jug Cock',
         size: '15 mm',
         variant: 'White — Pristine Smooth Pure',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture116.png'
     },
     {
-        id: '222',
+        id: '86',
         name: 'Three Way Elbow',
         size: '15 mm to 25 mm',
         variant: 'White — Pristine Smooth Pure',
@@ -636,363 +732,651 @@ const CATALOG = [
         img: 'Picture118.png'
     },
     {
-        id: '223',
+        id: '87',
         name: 'Dabba Shower',
         size: '15 mm fitting socket',
         variant: 'White — Pristine Smooth Pure',
         tab: 'bathroom',
-        img: 'Picture152.png'
+        img: 'Picture120.png'
     },
     {
-        id: '229',
+        id: '88',
         name: 'PP Polo Bib Cock Series',
         size: '1/2"',
-        variant: 'White Shell / High-Gloss Colored Handle — Short, Long, Nozzle, Foam Flow, Angle Cock, Washing Machine, 2-Way Angle Cock variants',
+        variant: 'White Shell / High-Gloss Colored Handle — Short, Long, Foam Flow', 
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture126.png'
     },
     {
-        id: '238',
-        name: 'PP Polo ABS Series',
+        id: '89',
+        name: 'PP Polo Nozzle',
         size: '1/2"',
-        variant: 'Chrome Plating Over White Shell — Short Body & Pillar Cock variants',
+        variant: 'White Shell', 
         tab: 'bathroom',
-        img: 'Picture119.jpg'
+        img: 'Picture127.png'
     },
     {
-        id: '240',
-        name: 'PP Mosco Bib Cock Series',
+        id: '90',
+        name: 'PP Polo angle cock',
         size: '1/2"',
-        variant: 'Full Branded Colored Poly — Short, Long, Nozzle, Foam Flow, Angle Cock, Pillar Cock variants',
+        variant: 'White Shell ', 
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture129.png'
     },
     {
-        id: '246',
+        id: '91',
+        name: 'PP Polo 2 way angle cock',
+        size: '1/2"',
+        variant: 'White Shell ', 
+        tab: 'bathroom',
+        img: 'Picture130.png'
+    },
+    {
+        id: '93',
+        name: 'PP Mosco Short Body',
+        size: '1/2"',
+        variant: 'Full Branded Colored Poly — Short',
+        tab: 'bathroom',
+        img: 'Picture134.png'
+    },
+    {
+        id: '94',
+        name: 'PP Mosco Long Body',
+        size: '1/2"',
+        variant: 'Full Branded Colored Poly — Short',
+        tab: 'bathroom',
+        img: 'Picture135.png'
+    },
+    {
+        id: '95',
+        name: 'PP Mosco Nozzle',
+        size: '1/2"',
+        variant: 'Full Branded Colored Poly — Short',
+        tab: 'bathroom',
+        img: 'Picture136.png'
+    },
+    {
+        id: '96',
+        name: 'PP Mosco Foam Flow',
+        size: '1/2"',
+        variant: 'Full Branded Colored Poly — Short',
+        tab: 'bathroom',
+        img: 'Picture137.png'
+    },
+    {
+        id: '97',
+        name: 'PP Mosco Angle Cock',
+        size: '1/2"',
+        variant: 'Full Branded Colored Poly — Short',
+        tab: 'bathroom',
+        img: 'Picture137.png'
+    },
+    {
+        id: '98',
+        name: 'PP Mosco Pillar Cock',
+        size: '1/2"',
+        variant: 'Full Branded Colored Poly — Short',
+        tab: 'bathroom',
+        img: 'Picture138.png'
+    },
+    {
+        id: '99',
         name: 'Sink Coupling',
         size: '1¼" × 3" and 1¼" × 4"',
         variant: 'White / Grey — Standard Structural Run',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture139.png'
     },
     {
-        id: '249',
+        id: '100',
+        name: 'Sink Coupling with double jali',
+        size: '1¼" × 3" and 1¼" × 4"',
+        variant: 'White / Grey — Standard Structural Run',
+        tab: 'bathroom',
+        img: 'Picture140.png'
+    },
+    {
+        id: '101',
         name: 'West Coupling',
         size: '1¾"',
         variant: 'White / Grey — Standard Structural Run',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture141.png'
     },
     {
-        id: '250',
-        name: 'PP Royal Bib Cock Series',
+        id: '102',
+        name: 'PP Royal Bib Cock Short Body',
         size: '1/2"',
-        variant: 'Premium White/Grey — Short, Long, Nozzle, Foam Flow, 2-Way, Angle Cock variants',
+        variant: 'Premium White/Grey ',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture142.png'
     },
     {
-        id: '256',
-        name: 'PP Royal Swan Neck Sink Cock',
+        id: '103',
+        name: 'PP Royal Bib Cock Long',
         size: '1/2"',
-        variant: 'Premium White / Grey',
+        variant: 'Premium White/Grey ',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture143.png'
     },
     {
-        id: '258',
-        name: 'Turbo Bib Cock Series',
+        id: '104',
+        name: 'PP Royal Bib Cock Nozzle',
         size: '1/2"',
-        variant: 'Dual Tone Accent — Short, Long, Nozzle, Foam Flow, Angle Cock variants',
+        variant: 'Premium White/Grey ',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture144.png'
     },
     {
-        id: '263',
+        id: '105',
+        name: 'PP Royal Bib Cock Foam Flow',
+        size: '1/2"',
+        variant: 'Premium White/Grey ',
+        tab: 'bathroom',
+        img: 'Picture145.png'
+    },
+    {
+        id: '106',
+        name: 'PP Royal Bib Cock Washing Machine',
+        size: '1/2"',
+        variant: 'Premium White/Grey ',
+        tab: 'bathroom',
+        img: 'Picture146.png'
+    },
+    {
+        id: '107',
+        name: 'PP Royal Bib Angle Cock',
+        size: '1/2"',
+        variant: 'Premium White/Grey ',
+        tab: 'bathroom',
+        img: 'Picture147.png'
+    },
+    {
+        id: '108',
+        name: 'PP Royal Bib Pillar Cock',
+        size: '1/2"',
+        variant: 'Premium White/Grey ',
+        tab: 'bathroom',
+        img: 'Picture148.png'
+    },
+    {
+        id: '109',
+        name: 'PP Royal Bib Sink Cock',
+        size: '1/2"',
+        variant: 'Premium White/Grey ',
+        tab: 'bathroom',
+        img: 'Picture149.png'
+    },
+    {
+        id: '110',
+        name: 'Turbo Bib Cock Short Body',
+        size: '1/2"',
+        variant: 'Dual Tone Accent',
+        tab: 'bathroom',
+        img: 'Picture150.png'
+    },
+    {
+        id: '111',
+        name: 'Turbo Bib Cock Long Body',
+        size: '1/2"',
+        variant: 'Dual Tone Accent',
+        tab: 'bathroom',
+        img: 'Picture151.png'
+    },
+    {
+        id: '112',
+        name: 'Turbo Bib Nozzle cock',
+        size: '1/2"',
+        variant: 'Dual Tone Accent',
+        tab: 'bathroom',
+        img: 'Picture152.png'
+    },
+    {
+        id: '113',
+        name: 'Turbo Bib Foam Flow Cock',
+        size: '1/2"',
+        variant: 'Dual Tone Accent',
+        tab: 'bathroom',
+        img: 'Picture153.png'
+    },
+    {
+        id: '114',
+        name: 'Turbo Bib Angle Cock',
+        size: '1/2"',
+        variant: 'Dual Tone Accent',
+        tab: 'bathroom',
+        img: 'Picture154.png'
+    },
+    {
+        id: '115',
         name: 'Zibra Bib Cock Series',
         size: '1/2"',
         variant: 'Zebra Stripe / Black & White — Short & Long Body variants',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture155.png'
     },
     {
-        id: '265',
+        id: '116',
         name: 'Corsa Bib Cock',
         size: '1/2"',
         variant: 'Standard White / Grey Framework',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture156.png'
     },
     {
-        id: '266',
+        id: '117',
         name: 'Diamond Bib Cock',
         size: '1/2"',
         variant: 'Premium Glossy High-Mirror Polishing',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture158.png'
     },
     {
-        id: '267',
+        id: '118',
         name: 'U-PVC Bib Cock',
         size: '1/2"',
         variant: 'Ivory / White Adaptation',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture159.png'
     },
     {
-        id: '268',
-        name: 'Fancy Bib Cock Series',
+        id: '119',
+        name: 'Fancy Bib Short Cock',
         size: '1/2"',
-        variant: 'Elegant White/Colored — Short, Long, Nozzle, Foam Flow, Angle Cock, Pillar Cock variants',
+        variant: 'Elegant White/Colored',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture160.png'
     },
     {
-        id: '274',
-        name: 'Classic Bib Cock Series',
+        id: '120',
+        name: 'Fancy Bib Long Cock',
         size: '1/2"',
-        variant: 'Classic White — Short, Long, Nozzle, Foam Flow, Angle Cock, Pillar Cock, Washing Machine variants',
+        variant: 'Elegant White/Colored',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture161.png'
     },
     {
-        id: '281',
-        name: 'Star Bib Cock Series',
+        id: '121',
+        name: 'Fancy Bib Nozzle Cock',
+        size: '1/2"',
+        variant: 'Elegant White/Colored',
+        tab: 'bathroom',
+        img: 'Picture162.png'
+    },
+    {
+        id: '122',
+        name: 'Fancy Bib Foam flow Cock',
+        size: '1/2"',
+        variant: 'Elegant White/Colored',
+        tab: 'bathroom',
+        img: 'Picture163.png'
+    },
+    {
+        id: '123',
+        name: 'Fancy Bib angle Cock',
+        size: '1/2"',
+        variant: 'Elegant White/Colored',
+        tab: 'bathroom',
+        img: 'Picture164.png'
+    },
+    {
+        id: '124',
+        name: 'Fancy Bib pillar Cock',
+        size: '1/2"',
+        variant: 'Elegant White/Colored',
+        tab: 'bathroom',
+        img: 'Picture165.png'
+    },
+    {
+        id: '125',
+        name: 'Classic Bib Short Cock',
+        size: '1/2"',
+        variant: 'Classic White ',
+        tab: 'bathroom',
+        img: 'Picture166.png'
+    },
+     {
+        id: '126',
+        name: 'Classic Bib Long Cock',
+        size: '1/2"',
+        variant: 'Classic White ',
+        tab: 'bathroom',
+        img: 'Picture167.png'
+    },
+     {
+        id: '127',
+        name: 'Classic Bib Nozzle Cock',
+        size: '1/2"',
+        variant: 'Classic White ',
+        tab: 'bathroom',
+        img: 'Picture168.png'
+    },
+     {
+        id: '128',
+        name: 'Classic Bib Foam Flow Cock',
+        size: '1/2"',
+        variant: 'Classic White ',
+        tab: 'bathroom',
+        img: 'Picture169.png'
+    },
+     {
+        id: '129',
+        name: 'Classic Bib Washing Machine tape',
+        size: '1/2"',
+        variant: 'Classic White ',
+        tab: 'bathroom',
+        img: 'Picture170.png'
+    },
+    {
+        id: '130',
+        name: 'Star Bib short Cock',
         size: '1/2" to 1"',
-        variant: 'White/Blue Accent — Short, Long, Nozzle, Washing Machine variants',
+        variant: 'White/Blue Accent',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture171.png'
     },
     {
-        id: '285',
-        name: 'Fancy Crystal Bib Cock Series',
+        id: '131',
+        name: 'Star Bib Long Cock',
+        size: '1/2" to 1"',
+        variant: 'White/Blue Accent',
+        tab: 'bathroom',
+        img: 'Picture172.png'
+    },
+    {
+        id: '132',
+        name: 'Star Bib Nozzle Cock',
+        size: '1/2" to 1"',
+        variant: 'White/Blue Accent',
+        tab: 'bathroom',
+        img: 'Picture173.png'
+    },
+    {
+        id: '133',
+        name: 'Star Bib Washing machine',
+        size: '1/2" to 1"',
+        variant: 'White/Blue Accent',
+        tab: 'bathroom',
+        img: 'Picture174.png'
+    },
+    {
+        id: '134',
+        name: 'Fancy Crystal Bib Short Cock',
         size: '1/2"',
-        variant: 'Crystal Transparent Synthetic Polymer — Short, Long, Nozzle, Foam Flow, Angle Cock, Pillar Cock variants',
+        variant: 'Crystal Transparent Synthetic Polymer ',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture175.png'
+    },
+     {
+        id: '135',
+        name: 'Fancy Crystal Bib Long Cock',
+        size: '1/2"',
+        variant: 'Crystal Transparent Synthetic Polymer ',
+        tab: 'bathroom',
+        img: 'Picture176.png'
+    },
+     {
+        id: '136',
+        name: 'Fancy Crystal Bib Nozzle Cock',
+        size: '1/2"',
+        variant: 'Crystal Transparent Synthetic Polymer ',
+        tab: 'bathroom',
+        img: 'Picture177.png'
+    },
+     {
+        id: '137',
+        name: 'Fancy Crystal Bib Foam Flow Cock',
+        size: '1/2"',
+        variant: 'Crystal Transparent Synthetic Polymer ',
+        tab: 'bathroom',
+        img: 'Picture178.png'
+    },
+     {
+        id: '138',
+        name: 'Fancy Crystal Bib Angle Cock',
+        size: '1/2"',
+        variant: 'Crystal Transparent Synthetic Polymer ',
+        tab: 'bathroom',
+        img: 'Picture179.png'
+    },
+     {
+        id: '139',
+        name: 'Fancy Crystal Bib Pillar Cock',
+        size: '1/2"',
+        variant: 'Crystal Transparent Synthetic Polymer ',
+        tab: 'bathroom',
+        img: 'Picture180.png'
     },
     {
-        id: '291',
+        id: '140',
         name: 'Folding Gutter Jali',
         size: '6" × 6"',
         variant: 'White / Grey — Standard Structural',
         tab: 'bathroom',
-        img: 'Picture118.png'
+        img: 'Picture181.png'
     },
     {
-        id: '292',
+        id: '141',
         name: 'ABS Slim Shower',
-        size: '4"×4" (Square) · 5"×5" (Round) · 6"×6" (Square)',
+        size: '4"×4" (Square) · 6"×6" (Square)',
         variant: 'Chrome Plating Over White Core',
         tab: 'bathroom',
-        img: 'Picture152.png'
+        img: 'Picture182.png'
     },
     {
-        id: '295',
-        name: 'PP Slim & Deluxe Shower',
-        size: '3" and 4" (Round)',
+        id: '142',
+        name: 'ABS Slim Shower',
+        size: '5"×5" (CIrcle) ',
+        variant: 'Chrome Plating Over White Core',
+        tab: 'bathroom',
+        img: 'Picture183.jpg'
+    },
+    {
+        id: '143',
+        name: 'PP Slim Shower',
+        size: '3" (Round)',
         variant: 'Standard Matte White / Grey',
         tab: 'bathroom',
-        img: 'Picture152.png'
+        img: 'Picture184.png'
     },
     {
-        id: '297',
+        id: '144',
+        name: 'PP Deluxe Shower',
+        size: '4" (Round)',
+        variant: 'Standard Matte White / Grey',
+        tab: 'bathroom',
+        img: 'Picture185.png'
+    },
+    {
+        id: '145',
         name: 'Waste Pipe (Standard)',
         size: '1¼" × 2.5 FT and 1¼" × 3 FT',
         variant: 'White / Grey — Corrugated Flexible Resin',
         tab: 'bathroom',
-        img: 'Picture152.png'
+        img: 'Picture186.png'
     },
     {
-        id: '299',
+        id: '146',
         name: 'Royal Spring Waste Pipe',
         size: '1¼"',
         variant: 'White — Reinforced Stretchable Pure Poly',
         tab: 'bathroom',
-        img: 'Picture152.png'
+        img: 'Picture188.png'
     },
     {
-        id: '300',
+        id: '147',
         name: 'Super Flow Waste Pipe',
         size: '1¼" × 2.5 FT and 1¼" × 3 FT',
         variant: 'White — Smooth Non-Clog Internal Layer',
         tab: 'bathroom',
-        img: 'Picture152.png'
+        img: 'Picture189.png'
     },
 
     // ════════════════════════════════
     // CATEGORY 5: AGRI IRRIGATION
     // ════════════════════════════════
     {
-        id: '94',
-        name: 'Back Flow NRV',
-        size: '2" to 6" (all sizes)',
-        variant: 'Black — Dense UV-Stabilized',
-        tab: 'agri',
-        img: 'Picture21.png'
-    },
-    {
-        id: '115',
+        id: '148',
         name: 'H.B. Green Foot Valve',
         size: '50 mm to 100 mm',
         variant: 'Green — High-Visibility Forest Cast',
         tab: 'agri',
-        img: 'Picture115.png'
+        img: 'Picture60.png'
     },
     {
-        id: '124',
+        id: '149',
         name: 'Foot Valve (Spring)',
-        size: '15 mm to 25 mm (Blue/Black) and 15 mm to 100 mm (Full Range, Black)',
-        variant: 'Blue / Black or Pure Black',
+        size: '15 mm to 25 mm ',
+        variant: 'Red',
         tab: 'agri',
         img: 'Picture65.png'
     },
     {
-        id: '125',
+        id: '150',
         name: 'Nipple Foot Valve (Flap)',
         size: '15 mm to 25 mm',
-        variant: 'Blue / Black',
+        variant: 'red',
         tab: 'agri',
-        img: 'Picture65.png'
+        img: 'Picture66.png'
     },
     {
-        id: '126',
+        id: '151',
         name: 'Nipple Foot Valve (Spring)',
         size: '15 mm to 25 mm',
-        variant: 'Blue / Black',
+        variant: 'Red',
         tab: 'agri',
-        img: 'Picture65.png'
-    },
-    {
-        id: '127',
-        name: 'Spring N.R.V.',
-        size: '15 mm to 25 mm',
-        variant: 'Blue / Black',
-        tab: 'agri',
-        img: 'Picture65.png'
-    },
-    {
-        id: '129',
-        name: 'Air Valve',
-        size: '15 mm to 50 mm',
-        variant: 'Black — Solid Carbon Reinforced',
-        tab: 'agri',
-        img: 'Picture65.png'
-    },
-    {
-        id: '133',
-        name: 'Foot Valve (Threaded)',
-        size: '15 mm to 150 mm — includes 15, 20, 25, 32, 40, 50, 65, 80, 100, 125, 150 mm',
-        variant: 'Black — Solid Carbon Reinforced',
-        tab: 'agri',
-        img: 'Picture65.png'
-    },
-    {
-        id: '141',
-        name: 'Nut Bolt Foot Valve',
-        size: '32 mm to 150 mm — includes 32, 40, 50, 65, 80, 100, 125, 150 mm',
-        variant: 'Black — Solid Carbon Reinforced',
-        tab: 'agri',
-        img: 'Picture65.png'
-    },
-    {
-        id: '148',
-        name: 'Bore Foot Valve',
-        size: '50 mm to 100 mm — includes 50, 65, 80, 100 mm',
-        variant: 'Black — Solid Carbon Reinforced',
-        tab: 'agri',
-        img: 'Picture65.png'
+        img: 'Picture66.png'
     },
     {
         id: '152',
+        name: 'Spring N.R.V.',
+        size: '15 mm to 25 mm',
+        variant: 'Red',
+        tab: 'agri',
+        img: 'Picture67.png'
+    },
+    {
+        id: '153',
+        name: 'Air Valve',
+        size: '15 mm to 50 mm',
+        variant: 'Red',
+        tab: 'agri',
+        img: 'Picture69.png'
+    },
+    {
+        id: '154',
+        name: 'Foot Valve (Threaded)',
+        size: '15 mm to 150 mm — includes 15, 20, 25, 32, 40, 50, 65, 80, 100, 125, 150 mm',
+        variant: 'Red — Solid Carbon Reinforced',
+        tab: 'agri',
+        img: 'Picture72.png'
+    },
+    {
+        id: '155',
+        name: 'Nut Bolt Foot Valve',
+        size: '32 mm to 150 mm — includes 32, 40, 50, 65, 80, 100, 125, 150 mm',
+        variant: 'Red — Solid Carbon Reinforced',
+        tab: 'agri',
+        img: 'Picture73.png'
+    },
+    {
+        id: '156',
+        name: 'Bore Foot Valve',
+        size: '50 mm to 100 mm — includes 50, 65, 80, 100 mm',
+        variant: 'Red — Solid Carbon Reinforced',
+        tab: 'agri',
+        img: 'Picture74.png'
+    },
+    {
+        id: '157',
         name: 'Non Return Valve (Standard)',
         size: '32 mm to 150 mm — includes 32, 40, 50, 65, 80, 100, 125, 150 mm',
         variant: 'Black — Thick-Wall Anti-Corrosive Shield',
         tab: 'agri',
-        img: 'Picture65.png'
+        img: 'Picture75.png'
     },
     {
-        id: '226',
+        id: '158',
         name: 'Water Softener',
         size: '1/2"',
         variant: 'White / Blue Cap',
         tab: 'agri',
-        img: 'Picture118.png'
+        img: 'Picture122.png'
     },
     {
-        id: '227',
+        id: '159',
         name: 'Water Filter',
         size: '1/2"',
         variant: 'Clear / Blue Intake',
         tab: 'agri',
-        img: 'Picture118.png'
+        img: 'Picture123.png'
     },
     {
-        id: '228',
+        id: '160',
         name: 'Mini Water Filter',
         size: '1/2"',
         variant: 'Clear / Blue Intake',
         tab: 'agri',
-        img: 'Picture118.png'
+        img: 'Picture123.png'
     },
     {
-        id: '302',
+        id: '161',
         name: 'Drip Jointer (Black)',
         size: '12 mm to 20 mm',
         variant: 'Black — High-Density Solid Matte',
         tab: 'agri',
-        img: 'Picture181.png'
+        img: 'Picture190.png'
     },
     {
-        id: '303',
+        id: '162',
         name: 'Drip Jointer (Blue)',
         size: '16 mm',
         variant: 'Blue — High-Visibility Primary Poly',
         tab: 'agri',
-        img: 'Picture181.png'
+        img: 'Picture191.png'
     },
     {
-        id: '311',
+        id: '163',
         name: 'Lateral Cock (Black)',
         size: '12 mm to 20 mm',
         variant: 'Black — High-Density Solid Matte',
         tab: 'agri',
-        img: 'Picture181.png'
+        img: 'Picture199.png'
     },
     {
-        id: '328',
+        id: '164',
         name: 'Mini Sprinkler',
         size: '1/2"',
         variant: 'Black Frame + Green Swivel Spindle',
         tab: 'agri',
-        img: 'Picture181.png'
+        img: 'Picture213.png'
     },
     {
-        id: '331',
+        id: '165',
         name: 'Venturi Set',
         size: '1½" to 2½"',
         variant: 'Green — Chemical Resistant Matte',
         tab: 'agri',
-        img: 'Picture115.png'
+        img: 'Picture211.png'
     },
     {
-        id: '332',
+        id: '166',
         name: 'Flush Valve',
         size: '1½" to 2½"',
         variant: 'Black — Dense UV-Stabilized',
         tab: 'agri',
-        img: 'Picture65.png'
+        img: 'Picture212.png'
     },
     {
-        id: '338',
+        id: '167',
         name: 'Rain Pipe Jointer',
         size: '1¼" to 1½"',
         variant: 'Black — Dense UV-Stabilized',
         tab: 'agri',
-        img: 'Picture194.png'
+        img: 'Picture214.png'
     },
     {
-        id: '341',
+        id: '168',
         name: 'Rain Pipe Cock',
         size: '1¼" to 1½"',
         variant: 'Black — Dense UV-Stabilized',
@@ -1000,12 +1384,12 @@ const CATALOG = [
         img: 'Picture194.png'
     },
     {
-        id: '346',
+        id: '169',
         name: 'Rain Pipe (Semi & Virgin — 100 MTR Roll)',
         size: '40 mm',
         variant: 'Black — Dense UV-Stabilized',
         tab: 'agri',
-        img: 'Picture181.png'
+        img: 'Picture220.png'
     }
 ];
 
