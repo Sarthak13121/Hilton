@@ -284,20 +284,6 @@ const CATALOG = [
         img: 'Picture31.png'
     },
     {
-        id: '32',
-        name: 'Flange (Open)',
-        size: '2" to 6"',
-        variant: 'Black — Solid Machined Carbon Poly',
-        tab: 'saddles',
-    },
-    {
-        id: '33',
-        name: 'Flange (Close Blind)',
-        size: '2" to 10"',
-        variant: 'Black — Solid Machined Carbon Poly',
-        tab: 'saddles',
-    },
-    {
         id: '34',
         name: 'Flange (TEL)',
         size: '2" to 10"',
